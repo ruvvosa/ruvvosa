@@ -45,10 +45,5 @@
  
 
 
-[![GitPet](https://ais-dev-tjtrcmuuxewe23xjotggqv-254698911650.asia-northeast1.run.app/api/pet?username=ruvvosa&theme=forest&name=ruvvosa&stage=master&mood=ENERGETIC)](https://github.com/ruvvosa)
-
-
-</div>
-
 
 
