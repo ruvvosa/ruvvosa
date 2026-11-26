@@ -41,14 +41,6 @@
  <img src = "https://img.shields.io/badge/careerly-white.svg?style=flat-square&logo=cloudera&logoColor=black" /></a>
  <br>
 
-<a href="https://www.gitanimals.org/">
-      <img
-        src="https://render.gitanimals.org/guilds/680048729661395855/draw"
-        width="600"
-        height="300"
-        alt="gitanimals"
-      />
-    </a>
 
  
 
