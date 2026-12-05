@@ -39,6 +39,8 @@
  <img src = "https://img.shields.io/badge/instagram-FF0069.svg?style=flat-square&logo=instagram&logoColor=white" /></a>
  <a href="https://www.careerly.co.kr/profile/506004" target="_blank">
  <img src = "https://img.shields.io/badge/careerly-white.svg?style=flat-square&logo=cloudera&logoColor=black" /></a>
+
+  [![ruvvosa's GitCat](https://git-cat-six.vercel.app/api/render/farm/ruvvosa?theme=TWILIGHT_CLOUD)](https://git-cat-six.vercel.app)
  <br>
 
 
