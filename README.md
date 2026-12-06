@@ -1,6 +1,4 @@
 
-<div align="center" href="https://git-cat-six.vercel.app">
-  <img src="https://git-cat-six.vercel.app/api/render/line/ruvvosa?width=640&height=116&label=false&petId=cat_49de8b7f59" width="640" height="116" alt="ruvvosa's GitCat Line" />
 
 <!-- 기술 스택 -->
 <h3 align = "center">📌 Tech Stack</h3><p align="center">Techs that I've used at least once
